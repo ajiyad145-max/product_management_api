@@ -5,7 +5,7 @@ POST http://127.0.0.1:8000/register/
 Content-Type: application/json
 
 {
-    "username":"owner",
+    "username":"owner2",
     "password":"password@123"
 }
 
@@ -16,7 +16,7 @@ POST http://127.0.0.1:8000/token/
 Content-Type: application/json
 
 {
-    "username":"owner",
+    "username":"owner2",
     "password":"password@123"
 }
 
@@ -25,43 +25,49 @@ Content-Type: application/json
 ###
 GET http://127.0.0.1:8000/product/
 Accept: application/json
+Authorization: Token c954c9d93e3984dd60cc437047c3bd05a5cc299c
 
 
 #api call for create product
 ###
 POST http://127.0.0.1:8000/product/
 Content-Type: application/json
+Authorization: Token c954c9d93e3984dd60cc437047c3bd05a5cc299c
 
 {
-    "product_name":"smart watch",
-    "product_code":"WGR34H7",
+    "product_name":"earbud",
+    "product_code":"WAH84H7",
     "price":2499,
     "stock_quantity":100
 }
 
 #api call for retrieve product
 ###
-GET http://127.0.0.1:8000/product/1/
+GET http://127.0.0.1:8000/product/3/
 Accept: application/json
+Authorization: Token c954c9d93e3984dd60cc437047c3bd05a5cc299c
 
 #api call for update product
 ###
-PUT  http://127.0.0.1:8000/product/1/
+PUT  http://127.0.0.1:8000/product/3/
 Content-Type: application/json
+Authorization: Token c954c9d93e3984dd60cc437047c3bd05a5cc299c
 
 {
-    "id": 1,
-    "product_name": "smart watch",
-    "product_code": "WGR34H7",
+    "id": 3,
+    "product_name": "earbud",
+    "product_code": "WAH84H7",
     "category": "Electronics",
     "price": "2499.00",
-    "stock_quantity": 50,
-    "image": null
+    "stock_quantity": 100,
+    "image": null,
+    "owner": 1
 }
 
 
 
 #api call for delete product
 ###
-DELETE  http://127.0.0.1:8000/product/1/
+DELETE  http://127.0.0.1:8000/product/3/
 Accept: application/json
+Authorization: Token c954c9d93e3984dd60cc437047c3bd05a5cc299c
