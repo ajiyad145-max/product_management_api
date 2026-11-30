@@ -20,3 +20,48 @@ Content-Type: application/json
     "password":"password@123"
 }
 
+
+#api call for list product
+###
+GET http://127.0.0.1:8000/product/
+Accept: application/json
+
+
+#api call for create product
+###
+POST http://127.0.0.1:8000/product/
+Content-Type: application/json
+
+{
+    "product_name":"smart watch",
+    "product_code":"WGR34H7",
+    "price":2499,
+    "stock_quantity":100
+}
+
+#api call for retrieve product
+###
+GET http://127.0.0.1:8000/product/1/
+Accept: application/json
+
+#api call for update product
+###
+PUT  http://127.0.0.1:8000/product/1/
+Content-Type: application/json
+
+{
+    "id": 1,
+    "product_name": "smart watch",
+    "product_code": "WGR34H7",
+    "category": "Electronics",
+    "price": "2499.00",
+    "stock_quantity": 50,
+    "image": null
+}
+
+
+
+#api call for delete product
+###
+DELETE  http://127.0.0.1:8000/product/1/
+Accept: application/json

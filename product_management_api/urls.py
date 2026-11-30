@@ -20,8 +20,14 @@ from django.urls import path
 from accounts.views import UserRegisterView
 from rest_framework.authtoken.views import ObtainAuthToken
 
+from products.views import ProductListCreateView
+from products.views import ProductRetrieveUpdateDeleteView
+
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('register/',UserRegisterView.as_view()),
     path('token/',ObtainAuthToken.as_view()),
+
+    path('product/',ProductListCreateView.as_view()),
+    path('product/<int:pk>/',ProductRetrieveUpdateDeleteView.as_view()),
 ]
