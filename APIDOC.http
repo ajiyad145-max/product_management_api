@@ -1,0 +1,22 @@
+# api call for registration
+
+###
+POST http://127.0.0.1:8000/register/
+Content-Type: application/json
+
+{
+    "username":"owner",
+    "password":"password@123"
+}
+
+#api call for token
+
+###
+POST http://127.0.0.1:8000/token/
+Content-Type: application/json
+
+{
+    "username":"owner",
+    "password":"password@123"
+}
+
